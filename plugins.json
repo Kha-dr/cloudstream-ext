@@ -1,0 +1,116 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anoboy.art&sz=%size%",
+        "fileHash": "sha256-7a483a48b8beeb5c04f649ac0e7f392438b32fac89e64b5e332e5bbf6c0c80dc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Kha-dr/cloudstream-ext",
+        "fileSize": 39960,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "Kha-dr"
+        ],
+        "tvTypes": [
+            "AnimeMovie",
+            "Anime",
+            "OVA"
+        ],
+        "version": 42,
+        "internalName": "Anoboy",
+        "description": "Anoboy - Streaming Anime Sub Indo",
+        "url": "https://raw.githubusercontent.com/Kha-dr/cloudstream-ext/builds/Anoboy.cs3",
+        "name": "Anoboy"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cinezo.st&sz=%size%",
+        "fileHash": "sha256-b0985a5099faa1bce82d770c2a5cec8a25025ac58292b8075f4a56e95e807104",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Kha-dr/cloudstream-ext",
+        "fileSize": 39922,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kha-dr"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 2,
+        "internalName": "Cinezo",
+        "description": "Cinezo - Streaming Movies & Series with English & Indonesian Subtitles",
+        "url": "https://raw.githubusercontent.com/Kha-dr/cloudstream-ext/builds/Cinezo.cs3",
+        "name": "Cinezo"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=moviebox.ph&sz=%size%",
+        "fileHash": "sha256-bd9352206bd6c2c702f9d3a4f4ccc08ceae1fc76476e5604349641325f08f3b1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Kha-dr/cloudstream-ext",
+        "fileSize": 56177,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "Kha-dr"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime",
+            "AsianDrama"
+        ],
+        "version": 22,
+        "internalName": "Moviebox",
+        "description": "Movibox - Movie subtitle indonesia",
+        "url": "https://raw.githubusercontent.com/Kha-dr/cloudstream-ext/builds/Moviebox.cs3",
+        "name": "Moviebox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=new3.pusatfilm21info.com&sz=%size%",
+        "fileHash": "sha256-4f5f74247a51ded61598a80ddca239c67f35a6342f56edcc1f54bd12667ea041",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Kha-dr/cloudstream-ext",
+        "fileSize": 39015,
+        "status": 1,
+        "language": "id",
+        "authors": [
+            "Kha-dr"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "AsianDrama"
+        ],
+        "version": 3,
+        "internalName": "PusatFilm",
+        "description": "PusatFilm - Streaming Film & Series Sub Indo",
+        "url": "https://raw.githubusercontent.com/Kha-dr/cloudstream-ext/builds/PusatFilm.cs3",
+        "name": "PusatFilm"
+    },
+    {
+        "iconUrl": "https://github.com/baairon.png",
+        "fileHash": "sha256-f3cc94c5d4198a825aa6423e4df05aec690c8b7b6bc0f93e7ea4166d33b9c81a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Kha-dr/cloudstream-ext",
+        "fileSize": 99857,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Kha-dr"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "Torrent"
+        ],
+        "version": 2,
+        "internalName": "Torlink",
+        "description": "Torlink - Curated Torrent Streaming (YTS, EZTV, TPB, BitTorrented, Nyaa, SubsPlease) with EN & ID Subtitles",
+        "url": "https://raw.githubusercontent.com/Kha-dr/cloudstream-ext/builds/Torlink.cs3",
+        "name": "Torlink"
+    }
+]
