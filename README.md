@@ -40,8 +40,20 @@ Jika Anda ingin memperbarui file secara lokal di komputer Anda sebelum melakukan
 
 ---
 
+## 🧲 Torlink Extension
+
+Ekstensi **Torlink** mem-port sumber video kurasi dari [baairon/torlink](https://github.com/baairon/torlink) ke CloudStream3 (**YTS**, **EZTV**, **The Pirate Bay**, **BitTorrented**, **Nyaa**, dan **SubsPlease**) lengkap dengan katalog TMDB dan subtitle otomatis **Bahasa Indonesia & Inggris** (OpenSubtitles v3).
+
+### Persiapan di CloudStream
+1. **Aktifkan Torrent:** Masuk ke **Pengaturan** > **Umum** > **Jenis media pilihan (Preferred Media)** dan centang **Torrent**.
+2. **Aktifkan DNS over HTTPS (disarankan di Indonesia):** Masuk ke **Pengaturan** > **Umum** > **DNS over HTTPS** lalu pilih Cloudflare / Google / AdGuard agar domain indexer tidak terblokir ISP.
+3. **Tips Pencarian:** Gunakan pencarian biasa untuk katalog TMDB, atau awali dengan `raw:` (contoh: `raw: arcane 1080p`) untuk mencari langsung ke indexer torrent.
+
+---
+
 ## 🎬 Cinezo & PusatFilm Extensions
 
 - **Cinezo (`en`)**: Katalog TMDB (Movies, TV Series, Anime) dengan pemutar multi-server `player.cinezo.live` (HLS/DASH hingga 4K) dan subtitle otomatis **Bahasa Indonesia & Inggris** dari OpenSubtitles v3.
 - **PusatFilm (`id`)**: Streaming Film, Serial TV, dan Asian Drama Sub Indo ringan berbasis HTTP/Jsoup (tanpa WebView) dengan dukungan extractor `KotakAjaib`, `PlayHydraX`/`Abyss`, serta auto-update domain melalui `node PusatFilm/update-constants.js`.
+
 
