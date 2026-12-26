@@ -37,3 +37,15 @@ Jika Anda ingin memperbarui file secara lokal di komputer Anda sebelum melakukan
    ```
 3. Script akan langsung mendeteksi domain dan salt terbaru, serta memperbarui URL domain di `Anoboy.kt` dan salt di `Extractor.kt` secara otomatis.
 4. Anda tinggal melakukan commit dan push perubahan tersebut.
+
+---
+
+## 🧲 Torlink Extension
+
+Ekstensi **Torlink** mem-port sumber video kurasi dari [baairon/torlink](https://github.com/baairon/torlink) ke CloudStream3 (**YTS**, **EZTV**, **The Pirate Bay**, **BitTorrented**, **Nyaa**, dan **SubsPlease**) lengkap dengan katalog TMDB dan subtitle otomatis **Bahasa Indonesia & Inggris** (OpenSubtitles v3).
+
+### Persiapan di CloudStream
+1. **Aktifkan Torrent:** Masuk ke **Pengaturan** > **Umum** > **Jenis media pilihan (Preferred Media)** dan centang **Torrent**.
+2. **Aktifkan DNS over HTTPS (disarankan di Indonesia):** Masuk ke **Pengaturan** > **Umum** > **DNS over HTTPS** lalu pilih Cloudflare / Google / AdGuard agar domain indexer tidak terblokir ISP.
+3. **Tips Pencarian:** Gunakan pencarian biasa untuk katalog TMDB, atau awali dengan `raw:` (contoh: `raw: arcane 1080p`) untuk mencari langsung ke indexer torrent.
+
