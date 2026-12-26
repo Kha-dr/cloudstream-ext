@@ -37,3 +37,11 @@ Jika Anda ingin memperbarui file secara lokal di komputer Anda sebelum melakukan
    ```
 3. Script akan langsung mendeteksi domain dan salt terbaru, serta memperbarui URL domain di `Anoboy.kt` dan salt di `Extractor.kt` secara otomatis.
 4. Anda tinggal melakukan commit dan push perubahan tersebut.
+
+---
+
+## 🎬 Cinezo & PusatFilm Extensions
+
+- **Cinezo (`en`)**: Katalog TMDB (Movies, TV Series, Anime) dengan pemutar multi-server `player.cinezo.live` (HLS/DASH hingga 4K) dan subtitle otomatis **Bahasa Indonesia & Inggris** dari OpenSubtitles v3.
+- **PusatFilm (`id`)**: Streaming Film, Serial TV, dan Asian Drama Sub Indo ringan berbasis HTTP/Jsoup (tanpa WebView) dengan dukungan extractor `KotakAjaib`, `PlayHydraX`/`Abyss`, serta auto-update domain melalui `node PusatFilm/update-constants.js`.
+
