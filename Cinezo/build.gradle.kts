@@ -2,7 +2,7 @@
 cloudstream {
     language = "en"
     description = "Cinezo - Streaming Movies & Series with English & Indonesian Subtitles"
-    authors = listOf("khad1r")
+    authors = listOf("Kha-dr")
     status = 1
     iconUrl = "https://www.google.com/s2/favicons?domain=cinezo.st&sz=%size%"
     tvTypes = listOf(
