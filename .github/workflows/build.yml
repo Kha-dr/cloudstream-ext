@@ -36,13 +36,14 @@ jobs:
           cd $GITHUB_WORKSPACE/src
           node Anoboy/update-constants.js
           node Moviebox/update-constants.js
+          node PusatFilm/update-constants.js
           
           # Check if any constants were modified
-          if [ -n "$(git status --porcelain Anoboy Moviebox)" ]; then
+          if [ -n "$(git status --porcelain Anoboy Moviebox PusatFilm)" ]; then
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
             git config --local user.email "actions@github.com"
             git config --local user.name "GitHub Actions"
-            git add Anoboy Moviebox
+            git add Anoboy Moviebox PusatFilm
             git commit -m "Auto-update provider constants [skip ci]"
             git push origin HEAD:${{ github.ref_name }}
           else
